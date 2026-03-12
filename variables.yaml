@@ -1,0 +1,32 @@
+# 变量模板示例：
+properties:
+  registry:
+    group: "YOUR_REGISTRY_DOMAIN"
+    username: "***"
+    password: "***"
+  git:
+    path: "/Users/liuyuhua/kubernetes"
+    url: "YOUR_GIT_URL"
+    branch: "master"
+    username: "***"
+    email: "***"
+    password: "***"
+  tmpdir: "/Users/liuyuhua/tmp"
+app:
+  name: "admin-server",
+  version: "v1",
+  port: 33011,
+  type: "jar",
+  replicas: 1
+cluster:
+  name: "aws",
+  space: "yunji"
+build:
+  tmpFolder:
+    path: "/Users/liuyuhua/tmp/tmp_2152627875654919734"
+  file:
+    path: "/Users/liuyuhua/tmp/tmp_2152627875654919734/admin-server.jar"
+  baseImage: "{{properties.registry.group}}/library/openjdk11:alpine-shanghai",
+  time: "2022-04-10 13:06:13",
+  uuid: "e41d87bc-6ae0-461f-975f-f511ca1b496b",
+  shortUuid: "vf9pxcawhs9w"

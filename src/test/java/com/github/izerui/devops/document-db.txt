@@ -1,0 +1,268 @@
+======= 这里在mongodb-shell中运行以创建用户
+use bboss
+db.getSiblingDB("bboss").dropUser("bboss")
+db.createUser(
+   {
+     user: "bboss",
+     pwd: "qEuCmn4VlSI",
+     roles: [{"role":"readWrite","db":"bboss"}],
+   }
+)
+
+use bulletin
+db.getSiblingDB("bulletin").dropUser("bulletin")
+db.createUser(
+   {
+     user: "bulletin",
+     pwd: "PtAbniLQSH5",
+     roles: [{"role":"readWrite","db":"bulletin"}],
+   }
+)
+
+use code2
+db.getSiblingDB("code2").dropUser("code2")
+db.createUser(
+   {
+     user: "code2",
+     pwd: "ckJ7nzApQkV",
+     roles: [{"role":"readWrite","db":"code2"}],
+   }
+)
+
+use config
+db.getSiblingDB("config").dropUser("config")
+db.createUser(
+   {
+     user: "config",
+     pwd: "oM16ZLloQbW",
+     roles: [{"role":"readWrite","db":"config"}],
+   }
+)
+
+use crm
+db.getSiblingDB("crm").dropUser("crm")
+db.createUser(
+   {
+     user: "crm",
+     pwd: "aQNGRdnEt8q",
+     roles: [{"role":"readWrite","db":"crm"}],
+   }
+)
+
+use development
+db.getSiblingDB("development").dropUser("development")
+db.createUser(
+   {
+     user: "development",
+     pwd: "NOSSN6J5FSk",
+     roles: [{"role":"readWrite","db":"development"}],
+   }
+)
+
+use documentary_note
+db.getSiblingDB("documentary_note").dropUser("documentary_note")
+db.createUser(
+   {
+     user: "documentary_note",
+     pwd: "ySotBoucAiW",
+     roles: [{"role":"readWrite","db":"documentary_note"}],
+   }
+)
+
+use esms
+db.getSiblingDB("esms").dropUser("esms")
+db.createUser(
+   {
+     user: "esms",
+     pwd: "xuPYpR8Q0aU",
+     roles: [{"role":"readWrite","db":"esms"}],
+   }
+)
+
+use file_template
+db.getSiblingDB("file_template").dropUser("file_template")
+db.createUser(
+   {
+     user: "file_template",
+     pwd: "tax9vYmZYDK",
+     roles: [{"role":"readWrite","db":"file_template"}],
+   }
+)
+
+use finance
+db.getSiblingDB("finance").dropUser("finance")
+db.createUser(
+   {
+     user: "finance",
+     pwd: "0BXhjPHXwu1",
+     roles: [{"role":"readWrite","db":"finance"}],
+   }
+)
+
+use hr
+db.getSiblingDB("hr").dropUser("hr")
+db.createUser(
+   {
+     user: "hr",
+     pwd: "6iWf93fSnBr",
+     roles: [{"role":"readWrite","db":"hr"}],
+   }
+)
+
+use mail-center
+db.getSiblingDB("mail-center").dropUser("mail-center")
+db.createUser(
+   {
+     user: "mail-center",
+     pwd: "7gaMTjMHwRv",
+     roles: [{"role":"readWrite","db":"mail-center"}],
+   }
+)
+
+use message
+db.getSiblingDB("message").dropUser("message")
+db.createUser(
+   {
+     user: "message",
+     pwd: "q4hZtDfq5BB",
+     roles: [{"role":"readWrite","db":"message"}],
+   }
+)
+
+use process
+db.getSiblingDB("process").dropUser("process")
+db.createUser(
+   {
+     user: "process",
+     pwd: "ftYLd6KOXum",
+     roles: [{"role":"readWrite","db":"process"}],
+   }
+)
+
+use proofing
+db.getSiblingDB("proofing").dropUser("proofing")
+db.createUser(
+   {
+     user: "proofing",
+     pwd: "fpKwO6UIapO",
+     roles: [{"role":"readWrite","db":"proofing"}],
+   }
+)
+
+use purchase_note
+db.getSiblingDB("purchase_note").dropUser("purchase_note")
+db.createUser(
+   {
+     user: "purchase_note",
+     pwd: "MPkWdRTZ6xx",
+     roles: [{"role":"readWrite","db":"purchase_note"}],
+   }
+)
+
+use rbac
+db.getSiblingDB("rbac").dropUser("rbac")
+db.createUser(
+   {
+     user: "rbac",
+     pwd: "scxnJ92UNCN",
+     roles: [{"role":"readWrite","db":"rbac"}],
+   }
+)
+
+use sale
+db.getSiblingDB("sale").dropUser("sale")
+db.createUser(
+   {
+     user: "sale",
+     pwd: "02HqyJiXrKO",
+     roles: [{"role":"readWrite","db":"sale"}],
+   }
+)
+
+use warehouse
+db.getSiblingDB("warehouse").dropUser("warehouse")
+db.createUser(
+   {
+     user: "warehouse",
+     pwd: "iKd2qeLT869",
+     roles: [{"role":"readWrite","db":"warehouse"}],
+   }
+)
+
+use yeepay
+db.getSiblingDB("yeepay").dropUser("yeepay")
+db.createUser(
+   {
+     user: "yeepay",
+     pwd: "P6aHCbeKDz6",
+     roles: [{"role":"readWrite","db":"yeepay"}],
+   }
+)
+
+======= 这里发送给开发人员修改连接串
+bboss        qEuCmn4VlSI
+bulletin        PtAbniLQSH5
+code2        ckJ7nzApQkV
+config        oM16ZLloQbW
+crm        aQNGRdnEt8q
+development        NOSSN6J5FSk
+documentary_note        ySotBoucAiW
+esms        xuPYpR8Q0aU
+file_template        tax9vYmZYDK
+finance        0BXhjPHXwu1
+hr        6iWf93fSnBr
+mail-center        7gaMTjMHwRv
+message        q4hZtDfq5BB
+process        ftYLd6KOXum
+proofing        fpKwO6UIapO
+purchase_note        MPkWdRTZ6xx
+rbac        scxnJ92UNCN
+sale        02HqyJiXrKO
+warehouse        iKd2qeLT869
+yeepay        P6aHCbeKDz6
+
+
+======= 这里发送给开发人员的连接串
+mongodb://bboss:qEuCmn4VlSI@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/bboss?retrywrites=false
+mongodb://bulletin:PtAbniLQSH5@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/bulletin?retrywrites=false
+mongodb://code2:ckJ7nzApQkV@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/code2?retrywrites=false
+mongodb://config:oM16ZLloQbW@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/config?retrywrites=false
+mongodb://crm:aQNGRdnEt8q@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/crm?retrywrites=false
+mongodb://development:NOSSN6J5FSk@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/development?retrywrites=false
+mongodb://documentary_note:ySotBoucAiW@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/documentary_note?retrywrites=false
+mongodb://esms:xuPYpR8Q0aU@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/esms?retrywrites=false
+mongodb://file_template:tax9vYmZYDK@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/file_template?retrywrites=false
+mongodb://finance:0BXhjPHXwu1@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/finance?retrywrites=false
+mongodb://hr:6iWf93fSnBr@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/hr?retrywrites=false
+mongodb://mail-center:7gaMTjMHwRv@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/mail-center?retrywrites=false
+mongodb://message:q4hZtDfq5BB@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/message?retrywrites=false
+mongodb://process:ftYLd6KOXum@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/process?retrywrites=false
+mongodb://proofing:fpKwO6UIapO@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/proofing?retrywrites=false
+mongodb://purchase_note:MPkWdRTZ6xx@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/purchase_note?retrywrites=false
+mongodb://rbac:scxnJ92UNCN@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/rbac?retrywrites=false
+mongodb://sale:02HqyJiXrKO@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/sale?retrywrites=false
+mongodb://warehouse:iKd2qeLT869@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/warehouse?retrywrites=false
+mongodb://yeepay:P6aHCbeKDz6@aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017/yeepay?retrywrites=false
+
+
+======= 这里需要在恢复mongodb的机器上运行恢复脚本
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d bboss /home/ssm-user/mongo_backup/export/bboss --username bboss --password qEuCmn4VlSI
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d bulletin /home/ssm-user/mongo_backup/export/bulletin --username bulletin --password PtAbniLQSH5
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d code2 /home/ssm-user/mongo_backup/export/code2 --username code2 --password ckJ7nzApQkV
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d config /home/ssm-user/mongo_backup/export/config --username config --password oM16ZLloQbW
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d crm /home/ssm-user/mongo_backup/export/crm --username crm --password aQNGRdnEt8q
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d development /home/ssm-user/mongo_backup/export/development --username development --password NOSSN6J5FSk
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d documentary_note /home/ssm-user/mongo_backup/export/documentary_note --username documentary_note --password ySotBoucAiW
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d esms /home/ssm-user/mongo_backup/export/esms --username esms --password xuPYpR8Q0aU
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d file_template /home/ssm-user/mongo_backup/export/file_template --username file_template --password tax9vYmZYDK
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d finance /home/ssm-user/mongo_backup/export/finance --username finance --password 0BXhjPHXwu1
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d hr /home/ssm-user/mongo_backup/export/hr --username hr --password 6iWf93fSnBr
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d mail-center /home/ssm-user/mongo_backup/export/mail-center --username mail-center --password 7gaMTjMHwRv
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d message /home/ssm-user/mongo_backup/export/message --username message --password q4hZtDfq5BB
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d process /home/ssm-user/mongo_backup/export/process --username process --password ftYLd6KOXum
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d proofing /home/ssm-user/mongo_backup/export/proofing --username proofing --password fpKwO6UIapO
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d purchase_note /home/ssm-user/mongo_backup/export/purchase_note --username purchase_note --password MPkWdRTZ6xx
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d rbac /home/ssm-user/mongo_backup/export/rbac --username rbac --password scxnJ92UNCN
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d sale /home/ssm-user/mongo_backup/export/sale --username sale --password 02HqyJiXrKO
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d warehouse /home/ssm-user/mongo_backup/export/warehouse --username warehouse --password iKd2qeLT869
+sudo ./mongodb-database-tools/bin/mongorestore -h aws-mongo.cluster-c9kne8lrldzm.docdb.cn-northwest-1.amazonaws.com.cn:27017 -d yeepay /home/ssm-user/mongo_backup/export/yeepay --username yeepay --password P6aHCbeKDz6

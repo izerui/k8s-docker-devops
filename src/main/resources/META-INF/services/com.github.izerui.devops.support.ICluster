@@ -1,0 +1,7 @@
+com.github.izerui.devops.support.impl.LocalCluster
+com.github.izerui.devops.support.impl.AwsCluster
+com.github.izerui.devops.support.impl.HuaweiCluster
+com.github.izerui.devops.support.impl.AwsXjpCluster
+com.github.izerui.devops.support.impl.AliyunCluster
+com.github.izerui.devops.support.impl.CtyunCluster
+com.github.izerui.devops.support.impl.VolcCluster

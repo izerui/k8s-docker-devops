@@ -1,0 +1,32 @@
+apiVersion: v1
+clusters:
+- cluster:
+    certificate-authority-data: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURCVENDQWUyZ0F3SUJBZ0lJQ3BHUW5sRXlLZzR3RFFZSktvWklodmNOQVFFTEJRQXdGVEVUTUJFR0ExVUUKQXhNS2EzVmlaWEp1WlhSbGN6QWVGdzB5TXpFd01UY3hOREEwTWpGYUZ3MHpNekV3TVRReE5EQTVNakZhTUJVeApFekFSQmdOVkJBTVRDbXQxWW1WeWJtVjBaWE13Z2dFaU1BMEdDU3FHU0liM0RRRUJBUVVBQTRJQkR3QXdnZ0VLCkFvSUJBUURROStZR1VYR0VqMThEUE13WUxPOWtpUFdqbHUyUEdMWTl4N3NMRkJMV3gzTU03MElwMGdndVpGb0kKcGZYTFg2SjRYSVdZazRYUDVyYjBCaGRGd0pnUmJnTm55SWc5cm9oaTlRNk9vL1MwMnNPbFpodjdyMXBKVHVqNApTSTIxQU5DMWhLR0plRGttR0Y3T3pjOVFQQjd5SG9CanB2UzlCaE1SYWJYS2phR1FJU2s0QzJZU0lMSzdwdEZhCnF2bko5ei9mcU8vU2VlNXQ3dndzTi9wQXlTMVlCLzRKQWNoRG9HWHBHRXVkNXZQVEJ5aExpeTdEU0xqSzBqYWQKL056VEJSK3BMaUdxK0RPQ0t6RzRieUZFeU1KRzZIaVBOT1dBUnpMYmpxbE1tMWN0c0JaT2RaNXQxYnJUOWhvZgpYaU04TUZpZC81eDIrWmVKZjNNM2Y2QkV0c1JYQWdNQkFBR2pXVEJYTUE0R0ExVWREd0VCL3dRRUF3SUNwREFQCkJnTlZIUk1CQWY4RUJUQURBUUgvTUIwR0ExVWREZ1FXQkJTSHYzYU1hSnFvd1BSaFFNeHBjTmY2c213MUR6QVYKQmdOVkhSRUVEakFNZ2dwcmRXSmxjbTVsZEdWek1BMEdDU3FHU0liM0RRRUJDd1VBQTRJQkFRQU53WktaVWVjZwpxbmkyczhXVVhFRjAza1RZV0hHNWhVVkZDME44cnFhZWtObE5LY1RUelE1aWV2R2d0d3NvMTVqQW11bURPbDB0Ckhoa2tCYXg0SlM0cTRaVUZEUU8vWFV1Q2QzOWZrQ2V3Qnp2YXQ0WHJ6UTFvQk9Pb1ROL0ZCNWZSY1NtUm1UbS8KN1hBTVpuTDhNTUxoZVgwRGJGaWJHL1NJb1VSaitNYWV3bkp5MGlwditMMmYvVmEzZ2ppV2tKVkdaY05lYVpQNgpaRU5FZUQ1RFM3bE1YTHY2VktYOGVreUlDaDlQMjVLUXVYR0JwcFlWcmM3K3RPM3FVd1lNSkxaOHR4OHo0eHNVCjVUaUZxRlo2c25ZeXhsRTlUdG93ai9MZFZneHEwRXV0Uk56KzRuaVd5UGRyUDhUWXB1WnRCYzdCNTh1WnJGajUKSno0ZVpqREltSi9zCi0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K
+    server: https://CA85BC7972AE8CB20DFFE656DB68A91A.yl4.ap-southeast-1.eks.amazonaws.com
+  name: arn:aws:eks:ap-southeast-1:442224300541:cluster/yunji-southeast-1
+contexts:
+- context:
+    cluster: arn:aws:eks:ap-southeast-1:442224300541:cluster/yunji-southeast-1
+    user: arn:aws:eks:ap-southeast-1:442224300541:cluster/yunji-southeast-1
+  name: arn:aws:eks:ap-southeast-1:442224300541:cluster/yunji-southeast-1
+current-context: arn:aws:eks:ap-southeast-1:442224300541:cluster/yunji-southeast-1
+kind: Config
+preferences: {}
+users:
+- name: arn:aws:eks:ap-southeast-1:442224300541:cluster/yunji-southeast-1
+  user:
+    exec:
+      apiVersion: client.authentication.k8s.io/v1beta1
+      args:
+      - --region
+      - ap-southeast-1
+      - eks
+      - get-token
+      - --cluster-name
+      - yunji-southeast-1
+      - --output
+      - json
+      command: aws
+      env:
+      - name: AWS_PROFILE
+        value: xjp
